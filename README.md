@@ -92,6 +92,6 @@ We experimented with multiple architectures:
 
 ## 👨‍💻 Author
 
-**K. Shashank**
+**K.SRINIVASARAO**
 
 ⭐ If you find this project helpful, don’t forget to give it a star on GitHub!
